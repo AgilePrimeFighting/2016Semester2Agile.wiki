@@ -1,0 +1,27 @@
+# sprint 1
+Tasks | Responsible Person |Status
+---| --- | --- 
+Set up Tomcat in AWS |Jaturaporn Phromsa­nga &YuWenYuan |Done
+Configure tomcat in AWS |Jaturapor Phromsa­nga| Done 
+Set up database |Jixuan Chen & JiaweiZhang |Done 
+Create system architecture| TaichenLiu & Mingjun Wu |Done 
+Setup project skeleton |TaichenLiu & Mingjun Wu |Done 
+Deploy application |Taichen Liu & Jaturaporn Phromsa­nga |Done 
+Create repsonse table in DB, with columns responseID, customerID, questionID, answer(this table can be boolean, 1 or 0)| Mingjun Wu & YuWenYuan |Done 
+Retrieve question action |Taichen Liu | Done 
+Create customer table in DB, as well as the corresponding java class with annotation, the customer table only need an auto incremented primary key now. |YuWenYuan |Done
+Create back­end framework / page |TaichenLiu |Done 
+Save action  & Database update |TaichenLiu |Done
+
+
+# sprint 2
+
+Tasks | Responsible Person |Status
+---| --- | --- 
+Save responses from the prospect. Create ResponseService.java, with a method saveResponse(int customerID, int questionsID, boolean answer) so that each time the prospect answer questions, the back bean can invoke this method to save this response to the database |TaichenLiu & JiaweiZhang| Done 
+create back bean for the page that displays the questions as well as collecting the results; this bean will be calling the ResponseService.java to save the response in the database|Jixuan Chen & TaichenLiu| Done 
+  create corresponding Java class for response, with standard JPA annotation | TaichenLiu |Done 
+  As an administrator i need to delete a question because i no longer require it. | YuWenYuan & TaichenLiu| Done 
+  As a prospect i am presented with the question and answer format so i can provide my response | Jaturapor Phromsa­nga & TaichenLiu | Done 
+  create front­end framework / page. This will be a page that display all the questions in sequence, with a wizard­like structure. Meaning, prospects will start with question 1, click submit then be shown question 2 . after the last question the prospect will be shown a thank you page. |TaichenLiu |Done 
+  As an administrator i need to edit a question so i can correct errors |TaichenLiu & MingjunWu |Done 
