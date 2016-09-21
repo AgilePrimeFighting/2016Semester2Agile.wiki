@@ -64,3 +64,23 @@ treated as a yes / no question.
 
 ➔ save  action that saves and returns to display view
 
+# sprint 1
+User story (Showed in MYOB project​ board) (Done)
+
+As an As an administrator i need a web page that lets me create as many questions as i
+
+want, all with a yes / no answer.
+
+➢ Acceptance Criteria
+
+➔ a web page with a NEW QUESTION button
+
+➔ new question action requires following inputs:
+
+1. Question # (auto­populated & read­only)
+
+2. Question Text
+
+3. Answer Type (Yes / No)
+
+➔ Save and display question
