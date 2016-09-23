@@ -27,3 +27,8 @@ create back bean for the page that displays the questions as well as�
   As a prospect i am presented with the question and answer format so i can provide my response | Jaturapor Phromsa­nga & TaichenLiu | Done 
   create front­end framework / page. This will be a page that display all the questions in sequence, with a wizard­like structure. Meaning, prospects will start with question 1, click submit then be shown question 2 . after the last question the prospect will be shown a thank you page. |TaichenLiu |Done 
   As an administrator i need to edit a question so i can correct errors |TaichenLiu & MingjunWu |Done 
+As an admin i need to add new or edit products to the product list | Jixuan Chen & JiaweiZhang | Done
+As an admin i need to view the product list. | Jixuan Chen & JiaweiZhang | Done
+As a prospect i need to be able to move back to previous questions to change my response | Jixuan Chen & JiaweiZhang | Done
+
+
