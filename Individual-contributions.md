@@ -6,6 +6,7 @@ Configure tomcat in AWS |Jaturapor Phromsa­nga| Done
 Set up database |Jixuan Chen & JiaweiZhang |Done 
 Create system architecture| TaichenLiu & Mingjun Wu |Done 
 Create database architecture | Jixuan Chen & JiaweiZhang | Done
+Create class diagram | Jixuan Chen & JiaweiZhang | Done
 Setup project skeleton |TaichenLiu & Mingjun Wu |Done 
 Deploy application |Taichen Liu & Jaturaporn Phromsa­nga |Done 
 Create repsonse table in DB, with columns responseID, customerID, questionID, answer(this table can be boolean, 1 or 0)| Mingjun Wu & YuWenYuan |Done 
