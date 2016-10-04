@@ -2,6 +2,8 @@ Week   | Meeting  |  Date­Time |    Venue    |   Attendee   |   Outcome
 --- | --- | --- | --- | --- | --- | 
 3  |    Project scope |5/8/2016 18.00 ­ 21.00   |   UOA    |  Product Owner and Team  | 9.00-10.00 MYOB product owner briefly introduced their background and detailed presented their requirements about the whole project; 10.00-11.00 We built our Product backlog items together.
 
+3  |    Project scope |5/8/2016 18.00 ­ 21.00   |   UOA    |  Product Owner and Team  | 9.00-10.00 MYOB product owner briefly introduced their background and detailed presented their requirements about the whole project; 10.00-11.00 We built our Product backlog items together.
+
 4   |   Project plan | 11/8/2016   9.00 ­ 11.00 |  MYOB Office | Product Owner and Team  | 9.00-10.00 We showed the project plan to the Product owners,and they give some feedback to us(such as: they are still not sure about the outcome of the project until we show something to them); 10.00-11.00 We discuss about the design documents, such as our architectures,prototype(Mockup),management tools(Trello),database structures.
 
 5   | Planning (Sprint 1)| 19/8/2016 8.00 ­ 10.00|MYOB Office|Product Owner and Team|8.00-9.00 We showed our design documents to the customers,and they gave us some comments(they are less using database structures which may be dramatically modified with the project process and they like the prototype made by Mokeup);9.00-10.00 Customers prioritised sprint backlog items for the first sprint; we estimate the velocity for the first sprint.
