@@ -1,14 +1,25 @@
+**[Sprint5]**
+* Jaturaporn -- 
+
 **[Sprint4]**
 
-* Jason Liu -- Use email more frequently when lots of information needs to be communicated. Previously instant messaging was used more often, and as a result information becomes fragmented and can be easily overlooked.
+* Jason Liu -- Use email more frequently when lots of information needs to be communicated. Previously instant messaging was used more often, and as a result, information becomes fragmented and can be easily overlooked.
 
 * YuWenYuan -- More communication between team members are required,and work more efficiently.
+
+* Jaturaporn -- We should focus on what the team is doing at a time and follow. If we don't do that and when the team moved onto the next step, it quite annoying to go back even if it just a short sprint.      
 
 **[Sprint3]**
 * YuWenYuan -- Try more self-learning to solve the problem,and we can learn a lot from other team members as well.
 
+* Jaturaporn -- 
+
 **[Sprint2]**
 * YuWenYuan -- Respond questions in the chat group more quickly,then we can collect everyone's opinion immediately.
 
+* Jaturaporn -- If having a question or a doubt, please ask. However, before asking we should look around first, may be the topic that you want to ask has already been discussed or the answer might have been clearly stated in somewhere already.
+
 **[Sprint1]**
 * YuWenYuan -- Adjust the speed of working, maybe we can divide the tasks into three groups(pair-working),which may be more efficient.
+
+* Jaturaporn -- We need to have more communication on what each member is doing at a time so that it will be no duplicated work or two people doing the same thing which decreasing our outcome. 
