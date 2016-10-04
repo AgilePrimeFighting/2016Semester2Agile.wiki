@@ -48,3 +48,29 @@ As an admin i need to add new or edit products to the product list |JiaweiZhang 
 Add a details capture section to the recommendation form| Jaturaporn Phromsa­nga |Done 
 Apply MYOB branding to prospect Q&A pages | Mingjun Wu & YuWenYuan | Done
 As an admin i need to view the product list | Jixuan Chen | Done
+
+# sprint 4
+Tasks | Responsible Person |Status
+---| --- | --- 
+Modify EditQuestion.xhtml to put table for editing weight |JiaweiZhang & TaichenLiu |Done
+Modify CreateQuestion.xhtml to put weight table for adding weight |JiaweiZhang| Done 
+Modify AnswerQuestionBean.java to accumulate weight when prospects go through the questioning process |Mingjun Wu |Done 
+Modify CreateQuestionBean.java to create new weight|  Mingjun Wu |Done 
+Modify question table in ViewQuestion.xhtml to add culumn of all products match to each question's option to show weight | JiaweiZhang & TaichenLiu | Done
+Modify AnswerQuestionBean.java to select product recommendation by using accumulated weight from questioning processes and set different text according to whether a trial of the product recommendation is available | TaichenLiu | Done
+Modify EditQuestionBean.java to save modification of weight value |JiaweiZhang & TaichenLiu |Done 
+Modify ViewQuestionBean.java to initiate and set value for display weight data in question table in ViewQuestion.xhtml |JiaweiZhang & TaichenLiu |Done 
+Rename AddProduct.xhtml tao CreateProduct.xhtml| YuWenYuan |Done 
+Add PRODUCT_OVERVIEW column to product table |Taichen Liu | Done 
+Creating Weight table in DB, having 3 columns which are OPTION_ID, PRODUCT_ID and weight value |Taichen Liu |Done
+Modify Product.java, add a corresponding field productOverview to map the PRODUCT_OVERVIEW column in product table |TaichenLiu |Done 
+Create RecommendedProductBean.java so that the RecommendedProduct.xhtml has a back bean. |TaichenLiu |Done
+Modify EditProduct.xhtml, add a text area for administrator to write product overview in html.|TaichenLiu |Done
+modify layout of AnswerQuestion.xhtml|TaichenLiu |Done
+Change the CollectCustomerDetails.xhtml so that it does not contain any product recommendation|TaichenLiu |Done
+Insert the ID, has_trial and product name of recommended product and date to the database when customers submit their detail by modifying AnswerQuestionBean.java | Jaturaporn Phromsa­nga |Done 
+Modify ViewQuestion.xhtml to display range table| Jaturaporn Phromsa­nga |Done 
+Create RecommendedProduct.xhtml, so that after the prospect submit their information on the ColletCustomerDetailsPage, they will be redirected to this page and be given the reommended product information| Jixuan Chen | Done
+Modify ViewQuestionBean.java to initiate and set value for display in range table in ViewQuestion.xhtml | Jaturaporn Phromsa­nga & YuWenYuan |Done 
+Create Weight.java and WeightService.java for Weight table|JiaweiZhang & YuWenYuan |Done 
+Modify the CollectCustomerDetails.xhtml to display different text according to whether a trial of the product recommendation is available at the top of the page| Jixuan Chen | Done
