@@ -8,7 +8,10 @@ Frequency: Once per week
 
 * YuWenYuan -- More communication between team members are required,and work more efficiently.
 
-* Jaturaporn -- We should focus on what the team is doing at a time and follow. If we don't do that and when the team moved onto the next step, it quite annoying to go back even if it just a short sprint.      
+* Jaturaporn -- We should focus on what the team is doing at a time and follow. If we don't do that and when the team moved onto the next step, it quite annoying to go back even if it just a short sprint. 
+
+* JiaWei Zhang-- At start , I didn't pay much attention to split all the user stories. I just did what I think it is critical in this sprint. After finish a part of work , I found that there were lots of tasks which were split by different user stories. Then I picked lots of tasks which I finished and in process. But during my coding , I found some part difficult and I needed Jason to help me work it out. In these process , I found that I really need to pay attention to what my team was doing and picked the task that I was capable of. By the way , split up user stories is important and learn how to code together is also essential.
+     
 
 * Jixuan Chen -- 
 
@@ -21,6 +24,8 @@ Frequency: Once per week
 * YuWenYuan -- Respond questions in the chat group more quickly,then we can collect everyone's opinion immediately.
 
 * Jaturaporn -- If having a question or a doubt, please ask. However, before asking we should look around first, may be the topic that you want to ask has already been discussed or the answer might have been clearly stated in somewhere already.
+
+
 
 **[Sprint1]**
 * YuWenYuan -- Adjust the speed of working, maybe we can divide the tasks into three groups(pair-working),which may be more efficient.
