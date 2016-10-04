@@ -20,7 +20,8 @@ There are four functions in the Administrator homepage:
 * Master
 
 **Trello board link** 
-* https://trello.com/b/b1gttcKw/prime-project-board and https://trello.com/b/WrNTQnZq/prime-project-task-board
+* https://trello.com/b/b1gttcKw/prime-project-board 
+* https://trello.com/b/WrNTQnZq/prime-project-task-board
 
 ** A mapping between official name, UPI, GitHub username and Trello username of team Prime members**
 
