@@ -1,4 +1,4 @@
-##Sprint1
+##Sprint1 (Estimate velocity: Real velocity:)
 **As an administrator I need a web page that lets me create as many as questions I want with a yes / no answer**
 
 1. [passed]A web page with a NEW QUESTION button
