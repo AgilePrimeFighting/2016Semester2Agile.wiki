@@ -76,6 +76,8 @@ Create Weight.java and WeightService.java for Weight table|JiaweiZhang & YuWenYu
 Modify the CollectCustomerDetails.xhtml to display different text according to whether a trial of the product recommendation is available at the top of the page| Jixuan Chen | Done
 
 # sprint 5
+Tasks | Responsible Person |Status
+---| --- | --- 
 create trial company, load data, and create user accounts on MYOB trial site|Taichen Liu |Done
 create service to call soap api in order to create an user on MYOB trial site|Taichen Liu |Done
 Configuring project dependency in order to read and write soap xml|Taichen Liu |Done
