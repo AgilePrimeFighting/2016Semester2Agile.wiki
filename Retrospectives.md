@@ -28,7 +28,7 @@ For communication and synchronization between team members, we need to strenthen
 
 * Jaturaporn -- 
 
-* Jixuan Chen -- We need to strenthen our skills in programming with JSF because the amount of work is growing up so we need to accelerate our work.I suggest that we apply pair programming if two members of the team hold similar tasks or work on the same part of the project.Team members need to meet each other more frequently to have standup meetings to have better knowledge about others' work. 
+* Jixuan Chen -- We need to strenthen our skills in programming with JSF because the amount of work is growing up so we need to accelerate our work. I suggest that we continue to apply pair programming if two members of the team hold similar tasks or work on the same part of the project.Team members need to meet each other more frequently to have standup meetings to have better knowledge about others' work. 
 
 **[Sprint2]**
 * YuWenYuan -- Respond questions in the chat group more quickly,then we can collect everyone's opinion immediately.
@@ -37,6 +37,7 @@ For communication and synchronization between team members, we need to strenthen
 
 * JiaWei Zhang -- In this week , we divided our team into 3 parts with 2 people together and we found that this is a more efficient way compared with the first week  6 people together.
 
+* Jixuan Chen -- Team members have some problems in integration, and this occupied too much time. Each member need to take tasks by user story, but now we take tasks by project structure, this should be done after we get more familiar with the framework we applied.
 
 
 **[Sprint1]**
@@ -45,3 +46,5 @@ For communication and synchronization between team members, we need to strenthen
 * Jaturaporn -- We need to have more communication on what each member is doing at a time so that it will be no duplicated work or two people doing the same thing which decreasing our outcome. 
 
 * JiaWei Zhang -- Work with 6 people together to focus on one question sometimes is not high-efficient. Because there are lots of communication and negotiation with others better in a small group.
+
+* Jixuan Chen -- We estimated how our ability can match this sprint's task, and we negotiated with our customer to have a suitable work amount in the first sprint, that is a successful adjustment. We must continue to learn and be familiar with relevate technologies.
