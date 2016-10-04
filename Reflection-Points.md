@@ -9,4 +9,4 @@ Jaturaporn Phromsa­nga |Being more confident and clear about the whole 
 
 Member |Reflections
 ---| --- 
-YuWenYuan | In the following sprints, we are focusing on coding the programme by agile methods. Each week we have a meeting with the customers to review, respectotive the sprint and plan for the next sprint. With the process goes by, it seems that we are more familiar with the whole progress and more confident about what we should do next.Although there are still some problems which are out of our expectations (such as the SOAP API is much more complicated than we thought)but we can nail it.
+YuWenYuan | In the following sprints, we are focusing on coding the programme by agile methods. Each week we have a meeting with the customers to review, retrospective the sprint and plan for the next sprint. With the process goes by, it seems that we are more familiar with the whole progress and more confident about what we should do next.Although there are still some problems which are out of our expectations (such as the SOAP API is much more complicated than we thought)but we can nail it.
