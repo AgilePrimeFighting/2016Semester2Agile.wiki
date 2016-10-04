@@ -18,6 +18,8 @@ Frequency: Once per week
 **[Sprint3]**
 * YuWenYuan -- Try more self-learning to solve the problem,and we can learn a lot from other team members as well.
 
+* JiaWei Zhang --Study the jsf, spring and hibernate and finish the task of creating product pages. In this process , I found that , learn from others and consult the experienced people is very important.
+
 * Jaturaporn -- 
 
 **[Sprint2]**
@@ -25,9 +27,13 @@ Frequency: Once per week
 
 * Jaturaporn -- If having a question or a doubt, please ask. However, before asking we should look around first, may be the topic that you want to ask has already been discussed or the answer might have been clearly stated in somewhere already.
 
+* JiaWei Zhang -- 
+
 
 
 **[Sprint1]**
 * YuWenYuan -- Adjust the speed of working, maybe we can divide the tasks into three groups(pair-working),which may be more efficient.
 
 * Jaturaporn -- We need to have more communication on what each member is doing at a time so that it will be no duplicated work or two people doing the same thing which decreasing our outcome. 
+
+* JiaWei Zhang -- Work with 6 people together to focus on one question sometimes is not high-efficient. Because there are lots of communication and negotiation with others better in a small group.
