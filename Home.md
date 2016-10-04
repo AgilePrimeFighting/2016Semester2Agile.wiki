@@ -11,3 +11,7 @@ There are four functions in the Administrator homepage:
 * Notification Email：
  
 **Prospector Webpages**
+* Welcome Webpage(start answering questions);
+* Answer Questions;
+* Recommended Product Webpage;
+* Thank you Webpage;
