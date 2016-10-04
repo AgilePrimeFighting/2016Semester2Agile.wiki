@@ -4,6 +4,10 @@ Basically, the whole project is about web development.Once the customers access 
 
 **Administrator Webpages**
 
-There are four functions in the Administrator homepage: Maintain Questions();View Productions();View Responses();Notification Email()
+There are four functions in the Administrator homepage: 
+Maintain Questions();
+View Productions();
+View Responses();
+Notification Email()
  
 **Prospector Webpages**
