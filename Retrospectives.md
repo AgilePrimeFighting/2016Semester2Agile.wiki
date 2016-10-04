@@ -28,6 +28,8 @@ For communication and synchronization between team members, we need to strenthen
 
 * Jaturaporn -- 
 
+* Jixuan Chen -- We need to strenthen our skills in programming with JSF because the amount of work is growing up so we need to accelerate our work.I suggest apply pair programming if two members of the team hold similar tasks or work on the same part of the project.Team members need to meet each other more frequently to have standup meetings to have better knowledge about others' work. 
+
 **[Sprint2]**
 * YuWenYuan -- Respond questions in the chat group more quickly,then we can collect everyone's opinion immediately.
 
