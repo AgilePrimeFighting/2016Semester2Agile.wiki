@@ -38,3 +38,13 @@ Modify EditProductBean.java to provide support for add and remove of pdf files|J
 Modify CreateProductBean.java to provide support for add and remove of pdf files|JiaweiZhang|Done
 Confiure relationship OneToMany for pdf|JiaweiZhang|Done
 Modify EditProduct.xhtml to display configuration tools for pdf, video link and url ( Finish the pdf part , Jack)|JiaweiZhang|Done
+
+# sprint 3
+Tasks | Responsible Person |Status
+---| --- | --- 
+Add email address configuration to administrator control panel | TaichenLiu & Mingjun Wu & YuWenYuan |Done
+Notification to demand generation team |TaichenLiu| Done 
+As an admin i need to add new or edit products to the product list |JiaweiZhang |Done 
+Add a details capture section to the recommendation form| Jaturaporn Phromsa­nga |Done 
+Apply MYOB branding to prospect Q&A pages | Mingjun Wu & YuWenYuan | Done
+As an admin i need to view the product list | Jixuan Chen | Done
