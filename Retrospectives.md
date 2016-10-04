@@ -10,6 +10,8 @@ Frequency: Once per week
 
 * Jaturaporn -- We should focus on what the team is doing at a time and follow. If we don't do that and when the team moved onto the next step, it quite annoying to go back even if it just a short sprint.      
 
+* Jixuan Chen -- 
+
 **[Sprint3]**
 * YuWenYuan -- Try more self-learning to solve the problem,and we can learn a lot from other team members as well.
 
