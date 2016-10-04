@@ -2,6 +2,12 @@ Venue: MYOB office
 Attendees: Prime Team & MYOB(Aurelien Beraud & Matt Sealy)
 Frequency: Once per week
 
+**[Sprint5]**
+* Jixuan Chen -- We had optimized the strategy in this sprint, not only we had a precise task breakdown, but also we managed to define those tasks need to done by cooperation and we were successful in finishing these coupled tasks.
+In this week, communications between team members are enhanced, we tended to contact each other frequently and reported the progress in time, in this way, we had few problems in merging our work.
+
+
+
 **[Sprint4]**
 
 * Jason Liu -- Use email more frequently when lots of information needs to be communicated. Previously instant messaging was used more often, and as a result, information becomes fragmented and can be easily overlooked.
@@ -12,8 +18,8 @@ Frequency: Once per week
 
 * JiaWei Zhang-- At start , I didn't pay much attention to split all the user stories. I just did what I think it is critical in this sprint. After finish a part of work , I found that there were lots of tasks which were split by different user stories. Then I picked lots of tasks which I finished and in process. But during my coding , I found some part difficult and I needed Jason to help me work it out. In these process , I found that I really need to pay attention to what my team was doing and picked the task that I was capable of. By the way , split up user stories is important and learn how to code together is also essential.
      
-
-* Jixuan Chen -- 
+* Jixuan Chen -- We applied correct strategy during this sprint, we first break all user stories down into tasks and then all members were allocated with different set of tasks.
+For communication and synchronization between team members, we need to strenthen our skills in report individual progress to other members and know others' progress.
 
 **[Sprint3]**
 * YuWenYuan -- Try more self-learning to solve the problem,and we can learn a lot from other team members as well.
