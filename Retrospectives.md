@@ -27,7 +27,7 @@ Frequency: Once per week
 
 * Jaturaporn -- If having a question or a doubt, please ask. However, before asking we should look around first, may be the topic that you want to ask has already been discussed or the answer might have been clearly stated in somewhere already.
 
-* JiaWei Zhang -- 
+* JiaWei Zhang -- In this week , we divided our team into 3 parts with 2 people together and we found that this is a more efficient way compared with the first week  6 people together.
 
 
 
