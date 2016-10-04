@@ -9,3 +9,9 @@ Week   | Meeting  |     Date­Time |    Venue    |   Attendee   |              O
 7 |Review (Sprint 2)| 16/9/2016 8.00 ­ 8.30 |MYOB Office| Product Owner and Team ­ 
  |Planning (Sprint 3) |16/9/2016 8.30 ­ 10.00| MYOB Office |Product Owner and Team ­ 
  |Retrospective s (Sprint 2) |16/9/2016 14.00 ­ 15.00 |UOA| Team 
+8 |Review (Sprint 3)| 23/9/2016 8.00 ­ 8.30 |MYOB Office| Product Owner and Team ­ 
+ |Planning (Sprint 4) |23/9/2016 8.30 ­ 10.00| MYOB Office |Product Owner and Team ­ 
+ |Retrospective (Sprint 3) |23/9/2016 14.00 ­ 15.00 |UOA| Team 
+9 |Review (Sprint 4)| 30/9/2016 10.30 ­ 11.00 |MYOB Office| Product Owner and Team ­ 
+ |Planning (Sprint 5) |30/9/2016 11.00 ­ 11.30| MYOB Office |Product Owner and Team ­ 
+ |Retrospective (Sprint 4) |30/9/2016 14.00 ­ 15.00 |UOA| Team 
