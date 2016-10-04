@@ -30,18 +30,18 @@ create back bean for the page that displays the questions as well as�
 As an admin i need to add new or edit products to the product list | JiaweiZhang  &  Jixuan Chen | Done
 As an admin i need to view the product list. | Jixuan Chen & JiaweiZhang | Done
 As a prospect i need to be able to move back to previous questions to change my response | Jixuan Chen & JiaweiZhang | Done
-Create viewPDFBean.java to review all the pdf files under one product. | JiaweiZhang|Done
+Create viewPDFBean.java to review all the pdf files under one product.|JiaweiZhang|Done
 
-Create PDFService to implement upload and download function. Jason: This task might not be necessary. If the entity product is changed to include relationship with PDF, then the saving and updating of PDF records in the data base can be done by calling productService. | JiaweiZhang|Done
+Create PDFService to implement upload and download function. Jason: This task might not be necessary. If the entity product is changed to include relationship with PDF, then the saving and updating of PDF records in the data base can be done by calling productService.|JiaweiZhang|Done
 
-Create Pdf table in DB. Having 4 columns which are PDF_ID, PRODUCT_ID, PDF_NAME and PDF_FILE | JiaweiZhang|Done
+Create Pdf table in DB. Having 4 columns which are PDF_ID, PRODUCT_ID, PDF_NAME and PDF_FILE|JiaweiZhang|Done
 
-Create Pdf.java class referred to the Pdf table in DB.| JiaweiZhang|Done
+Create Pdf.java class referred to the Pdf table in DB.|JiaweiZhang|Done
 
-Modify EditProductBean.java to provide support for add and remove of pdf files| JiaweiZhang|Done
+Modify EditProductBean.java to provide support for add and remove of pdf files|JiaweiZhang|Done
 
-Modify CreateProductBean.java to provide support for add and remove of pdf files |JiaweiZhang|Done
+Modify CreateProductBean.java to provide support for add and remove of pdf files|JiaweiZhang|Done
 
-Confiure relationship OneToMany for pdf| JiaweiZhang|Done
+Confiure relationship OneToMany for pdf|JiaweiZhang|Done
 
-Modify EditProduct.xhtml to display configuration tools for pdf, video link and url ( Finish the pdf part , Jack) | JiaweiZhang|Done
+Modify EditProduct.xhtml to display configuration tools for pdf, video link and url ( Finish the pdf part , Jack)|JiaweiZhang|Done
