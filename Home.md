@@ -15,3 +15,21 @@ There are four functions in the Administrator homepage:
 * Answer Questions;
 * Recommended Product Webpage;
 * Thank you Webpage;
+
+**Prototype branch**
+* Master
+
+**Trello board link** 
+* https://trello.com/b/b1gttcKw/prime-project-board and https://trello.com/b/WrNTQnZq/prime-project-task-board
+
+** A mapping between official name, UPI, GitHub username and Trello username of team Prime members**
+
+Official name	UPI	GitHub username	Trello username
+Jiawei Zhang	jzha471	jackblack2016	jack85755728
+Jaturaporn Phromsanga	jphr114	Jatu-Phrom	bui_jatu
+Jixuan Chen	jche764	jche764	jimchen44
+Taichen Liu	tliu861	LIUTaichen	jasonliu92
+MingJun Wu	mwu397	NewBeeWu	mingjunwu
+Yu WenYuan	yyua177	RachaelYuan	rachaelyuan
+
+
