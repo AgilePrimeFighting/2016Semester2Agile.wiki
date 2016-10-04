@@ -38,7 +38,7 @@ Create Pdf table in DB. Having 4 columns which are PDF_ID, PRODUCT_ID, PDF_NAME 
 
 Create Pdf.java class referred to the Pdf table in DB.| JiaweiZhang|Done
 
-Modify EditProductBean.java to provide support for add and remove of pdf files | JiaweiZhang|Done
+Modify EditProductBean.java to provide support for add and remove of pdf files| JiaweiZhang|Done
 
 Modify CreateProductBean.java to provide support for add and remove of pdf files |JiaweiZhang|Done
 
