@@ -1,8 +1,8 @@
-Introduction: Basically, the whole project is about web development
+**Introduction**
+Basically, the whole project is about web development.Once the customers access to the website, after answering a serial of questions, they will get the most suitable product information(a pdf document or a video or a free trial about the product )for them. Therefore, these developed webpages can be divided into administrator-oriented and prospector-oriented.
 
+**Administrator pages**
 
-
-
-Administrator homepage
-
-prospector pages
+There are four functions in the Administrator homepage: Maintain Questions();View Productions();View Responses();Notification Email()
+ 
+**prospector pages**
