@@ -10,7 +10,7 @@ Jaturaporn Phromsa­nga |Being more confident and clear about the whole project.
 Member |Reflections
 ---| --- 
 YuWenYuan | In the following sprints, we are focusing on coding the programme by agile methods. Each week we have a meeting with the customers to review, retrospective the sprint and plan for the next sprint. With the process goes by, it seems that we are more familiar with the whole progress and more confident about what we should do next.Although there are still some problems which are out of our expectations (such as the SOAP API is much more complicated than we thought)but we can nail it.
-Jaturaporn | Since the last reflection, we were continue working on the project, and because we are more familiar with the processes in every sprint for example, what should we do first,  what should we do at a time and what should we do next. We improve how we work together every week by discussing in a meeting such as retrospective which helps us a lot. As a result, in my opinion, everything can go quite well. However, sometimes we met some problems from both coding and working together issues but I can find that we are able to cope it much better than before.  
+Jaturaporn Phromsa-nga | Since the last reflection, we were continue working on the project, and because we are more familiar with the processes in every sprint for example, what should we do first,  what should we do at a time and what should we do next. We improve how we work together every week by discussing in a meeting such as retrospective which helps us a lot. As a result, in my opinion, everything can go quite well. However, sometimes we met some problems from both coding and working together issues but I can find that we are able to cope it much better than before.  
 
 
  
