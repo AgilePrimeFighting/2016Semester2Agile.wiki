@@ -74,3 +74,7 @@ Create RecommendedProduct.xhtml, so that after the prospect submit their informa
 Modify ViewQuestionBean.java to initiate and set value for display in range table in ViewQuestion.xhtml | Jaturaporn Phromsa­nga & YuWenYuan |Done 
 Create Weight.java and WeightService.java for Weight table|JiaweiZhang & YuWenYuan |Done 
 Modify the CollectCustomerDetails.xhtml to display different text according to whether a trial of the product recommendation is available at the top of the page| Jixuan Chen | Done
+
+# sprint 5
+Tasks | Responsible Person |Status
+---| --- | --- 
