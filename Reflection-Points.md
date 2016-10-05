@@ -1,3 +1,5 @@
+##After Sprint 2
+
 Member |Reflections
 ---| --- 
 Jason Liu Taichen |Previously we only started working on the project from the start of each week. This leaves us with insufficient time to complete the work and make it stressful to meet the deadlines. We decided to start working right after the meeting with the product owners each week. This gives us a lot more time and allows us to have a more sustainable pace of development not only between sprints but also within the sprints. This change has made the development work much smoother and improved both the quality of the product we are building and the quality of life of the development team members.
@@ -6,6 +8,8 @@ Ming Jun Wu |In the beginning, we do all the task together by meeting and discus
 JiaWei Zhang |At first we did our work in a team together. Then we found that the way that we did our work is kind of inefficient due to lots of negotiations and communications  between the team members. After that we found a way to fix that , 6 people was divided into 3 parts , 2 people together. Each part was responsible for the different work and we found luckily the efficiency was highly increased. For the first spring , we thought we could finish all the use r stories confidently. But we only finish 70 percent of all. Given that , for the sprint 2 , the amount of user stories we covered was cut down. At a suitable amount of stories , we didn’t feel that stressful and finish our work much easier. Also we finally found the use of estimation in our work. When we planned our sprint 2 , we review the work we had done in sprint 1 and estimated the work we could finish in the next sprint.
 Jixuan Chen| Before the 1st sprint starts we determined to work in pairs, two people take charge of back­end logic and database, two take charge of front­end user interface and scripts, two take charge of models, business logic and manage the whole structure of the project. Everyone is in charge of the work which is most familiar with thus the efficiency is increased. As for the arrangement of our work, we limited our work in sprint 1 on purpose by following the advice from our agile coach and increased the amount of work in the next sprint, because we became more familiar with the technologies and work so we were able to adapt to this adjustment in the sprint. As for communication with our product owners, we positively and frequently talked with them about requirements and design matters. We negotiated with them to adjust our work to their needs.
 Jaturaporn Phromsa­nga |Being more confident and clear about the whole project. Setting up the AWS environment seems the toughest task so far, but we did that. Working with JSF structure at the beginning is quite challenge because I have not used it before. I need to self-learn and sometimes ask someone who has worked on it before and now I think I can use it fluently.
+
+##After Sprint 4
 
 Member |Reflections
 ---| --- 
