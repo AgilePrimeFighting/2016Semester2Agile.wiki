@@ -20,7 +20,9 @@ Sprint | Number of all acceptance tests | Number of passed acceptance tests | Nu
 5|17|-|- 
 
 **Burn down chart**
+
 Actual velocity:
+
 Estimated velocity:
 
 ##Sprint1
