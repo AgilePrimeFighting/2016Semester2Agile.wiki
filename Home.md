@@ -5,10 +5,10 @@ Basically, the whole project is about web development.Once the customers access 
 **Administrator-oriented Webpages**
 
 There are four functions in the Administrator homepage: 
-* Maintain Questions：
-* View Productions：
-* View Responses：
-* Notification Email：
+* Maintain Questions
+* View Productions
+* View Responses
+* Notification Email
  
 **Prospector-oriented Webpages**
 * Welcome Webpage(start answering questions);
