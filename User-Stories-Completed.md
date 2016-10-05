@@ -19,13 +19,13 @@ Sprint | Number of all acceptance tests | Number of passed acceptance tests | Nu
 4|19|18|1
 5|17|-|- 
 
-**Burn down chart**
+**Burn down chart (Waiting for sprint 5 detail)** 
 
 Actual velocity:
 
 Estimated velocity:
 
-![](https://drive.google.com/open?id=0BxTeCThA5omBRlA3OFEybUszN2s)
+![](http://i533.photobucket.com/albums/ee336/Kaidou_kaoru/burndown_chart_zpsevuwc7vz.jpg)
 
 ##Sprint1
 **1. As an administrator, I need a web page that lets me create as many as questions I want with a yes / no answer.**
