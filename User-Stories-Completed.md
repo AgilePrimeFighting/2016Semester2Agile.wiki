@@ -1,16 +1,19 @@
-##Sprint1 (Estimate velocity: Real velocity:)
+##Conclusion
+**User stories and Acceptance test**
+Sprint | Number of all user stories | Number of pass user stories | Number of fail user stories  
+
+##Sprint1
 **As an administrator I need a web page that lets me create as many as questions I want with a yes / no answer**
 
-1. [passed]A web page with a NEW QUESTION button
+1.[passed]A web page with a NEW QUESTION button
 
-2. [passed]NEW question action requires following inputs:
+2.[passed]NEW question action requires following inputs:
 
      ­ Question number (auto ­populated & read­only)
 
      ­ Question Text
 
      ­ Answer Type (Yes / No)
-
 
 3.[passed]Save and display question
 
@@ -46,7 +49,6 @@ Response, Recommended Product, Trial
 
 3.[passed]EXPORT action that exports the response in CSV format.
 
-
 **As an administrator I can create a multiple choice question.**
 
 1.[passed]When creating the question I can list the possible answers to that question.
@@ -54,32 +56,36 @@ Response, Recommended Product, Trial
 2.[passed]If the administrator choose not to enter any possible answer then it should be treated as a yes / no question.
 
 ##Sprint3
-**As an administrator i need to add new or edit products to the product list. [6]**
+**As an administrator I need to add new or edit products to the product list. [6]**
 
 1.[passed]Add button that opens form for detail input:
-Product Name: 
-Active: Yes / No
-Trial: Yes / No
-If Trial = Yes then:
-   Provisioning URL
-   Provisioning Username
-   Provisioning Password
+     Product Name: 
+     Active: Yes / No
+     Trial: Yes / No
+     If Trial = Yes then:
+        Provisioning URL
+        Provisioning Username
+        Provisioning Password
 
-**As an administrator i need to view the product list. [5]**
+**As an administrator I need to view the product list. [5]**
 
 1. [passed]Product Maintenance button that opens product management page.
+
 2. [passed]List of products displayed with appropriate actions.
 
 ##Sprint4
 **As a prospect, I need to be shown the product overview, the product brochures, product videos and other related links to the product so that I can know more about the product [13]**
 
 1. [passed]Display the product recommendation page according to the mock up page provided by Matt.
+
 2. [passed]All four sections - html overview, pdf document links, embedded videos and  urls must be displayed
 
 **As an administrator, I need to see the range of the possible values for each product.**
 
-1.[passed] Have a range table with 4 columns: Showing the detail for all products which is product name, min value, max value, active/non-active 
+1.[passed] Have a range table with 4 columns: Showing the detail for all products which is product name, min value, max value, active/non-active
+ 
 2.[passed] The range table should be above the question table
+
 3.[passed]Refresh values every time the page is accessed
 
 **As an administrator, I need to be able to add the product weightage to each of the question option so that this data can be used in product recommendation [3]**
@@ -105,11 +111,11 @@ If Trial = Yes then:
 ##Sprint5
 **As a prospect , first get the recommended page before answer the personal details.**
 
-**As a prospect , I need to be able to start a free trail of the recommended product by receiving an email.**
+**As a prospect , I need to be able to start a free trial of the recommended product by receiving an email.**
 
 1.[passed]Create manually demo company.
-2.[passed]On the contact page , if the free trail is available  for the product , there should be a check box for the prospect to indicate whether they want to start a free trail or not. 
-3.[passed]If the prospect chose to start a free trail , they will receive an email with logging information (URL , the trial ) 
+2.[passed]On the contact page , if the free trail is available  for the product , there should be a check box for the prospect to indicate whether they want to start a free trial or not. 
+3.[passed]If the prospect chose to start a free trial , they will receive an email with logging information (URL , the trial ) 
 4.[passed]User can login the trail system with username and password
 
 **As an administrator, I need to be able to save and edit URLs so that they can be shown as additional links to the prospects [5]**
