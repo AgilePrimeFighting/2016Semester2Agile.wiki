@@ -1,6 +1,7 @@
 ##Conclusion
 **User stories and Acceptance test**
-Sprint | Number of all user stories | Number of pass user stories | Number of fail user stories  
+Sprint | Number of all user stories | Number of pass user stories | Number of fail user stories
+|---|---|---|---|  
 
 ##Sprint1
 **As an administrator I need a web page that lets me create as many as questions I want with a yes / no answer**
