@@ -75,7 +75,7 @@ create trial company, load data, and create user accounts on MYOB trial site|Tai
 create service to call soap API in order to create a user on MYOB trial site|Taichen Liu |Done
 Configuring project dependency in order to read and write soap xml|Taichen Liu |Done
 Modify EditProductBean.java to send parameter when preview button is clicked and Modify PreviewRecommendedProductBean.java to receive and set value to display|YuWen Yuan |Done
-Create PreviewRecommendedProduct.xhtml and its bean (These could be almost the same as RecommendedProduct)|YuWenYuan |Done
+Create PreviewRecommendedProduct.xhtml and its bean (These could be almost the same as RecommendedProduct)|YuWenYuan Taichen Liu|Done
 Add PREVIEW button in EditProduct.xhtml|YuWenYuan |Done
 Modify EditProductBean.java to provide support for add and remove of video links|YuWen Yuan |Done
 Create viewPDFBean.java to review all the pdf files under one product|Jiawei Zhang |Done
@@ -99,5 +99,5 @@ Modify CreateProductBean.java to provide support for add and remove of pdf files
 Modify CreateProductBean.java to provide support for add and remove of video links|YuWen Yuan |Done
 Modify EditProduct.xhtml to display configuration tools for pdf, video link and URL |JiaweiZhang & Jixuan Chen |Done
 Modify CreateProductBean.java to provide support for add and remove of URL |YuWen Yuan |Done
-Modify RecommendedProduct.xhtml and RecomendedProductBean.java to display full content of product recommendation page| Jixuan Chen & Mingjun Wu|Done
-Configure relationship OneToMany for URL, pdf, and videoLink in Product.java |Jiawei Zhang & Jixuan Chen |Done
+Modify RecommendedProduct.xhtml and RecomendedProductBean.java to display full content of product recommendation page| Jixuan Chen & Mingjun Wu Taichen Liu|Done
+Configure relationship OneToMany for URL, pdf, and videoLink in Product.java |Jiawei Zhang & Jixuan Chen Taichen Liu|Done
