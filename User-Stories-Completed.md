@@ -7,17 +7,17 @@ Sprint | Number of all user stories | Number of completed user stories | Number 
 2|5|5|0
 3|6|6|0
 4|6|5|1
-5|7|-|- 
+5|6|-|- 
 
 **Acceptance test**
 
-Sprint | Number of all acceptance test | Number of passed acceptance test | Number of failed acceptance test
+Sprint | Number of all acceptance tests | Number of passed acceptance tests | Number of failed acceptance tests
 ---|---|---|---
-1|13|13|0
-2|5|5|0
-3|6|6|0
-4|6|5|1
-5|7|-|- 
+1|3|3|0
+2|16|16|0
+3|16|16|0
+4|19|18|1
+5|17|-|- 
 
 **Burn down chart**
 
@@ -161,8 +161,9 @@ Response, Recommended Product, Trial
 *::Acceptance tests::*
 
 1. [passed]Apply this look and feel similar to MYOB website:
-https://www.myob.com/au/enterprise/software-systems/exo-erp
-https://www.myob.com/au/enterprise/contact-us
+
+     * https://www.myob.com/au/enterprise/software-systems/exo-erp
+     * https://www.myob.com/au/enterprise/contact-us
 
 2. [passed]Font = Ubuntu for titles, Arial for text,
 Primary colour = #5C247B,
