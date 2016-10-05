@@ -254,7 +254,7 @@ Secondary colour = #00959A
 
 4. [passed]SAVE button to save the text entered
 
-##Sprint5
+##Sprint5 (Have not been demo to customer to indicate if they pass acceptance tests yet)
 **1. As a prospect, first get the recommended page before answer the personal details. [3]**
 
 *::Acceptance tests::*
