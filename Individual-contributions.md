@@ -66,8 +66,8 @@ Modify ViewQuestionBean.java to initiate and set value for display in the range 
 Create Weight.java and WeightService.java for Weight table|JiaweiZhang & YuWenYuan |Done 
 Modify the CollectCustomerDetails.xhtml to display different text according to whether a trial of the product recommendation is available at the top of the page| Jixuan Chen | Done
 Fix issue in sprint 4:Add product overview in the CreateProduct.xhtml;Expand collection customer information label;
-Highlight the product name in recommended page;Recommended product issue.| Jixuan Chen| Done
-sprint 4 Test and debug. |Jiawei Zhang & Jixuan Chen & Mingjun Wu| Done
+Highlight the product name in recommended page;Recommended product issue| Jixuan Chen | Done
+sprint 4 Test and debug | Jiawei Zhang & Jixuan Chen & Mingjun Wu | Done
 
 # sprint 5 (May need to edit)
 Tasks | Responsible Person |Status
