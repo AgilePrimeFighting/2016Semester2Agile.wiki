@@ -20,7 +20,8 @@ Sprint | Number of all acceptance tests | Number of passed acceptance tests | Nu
 5|17|-|- 
 
 **Burn down chart**
-
+Actual velocity:
+Estimated velocity:
 
 ##Sprint1
 **1. As an administrator, I need a web page that lets me create as many as questions I want with a yes / no answer.**
@@ -44,7 +45,7 @@ Sprint | Number of all acceptance tests | Number of passed acceptance tests | Nu
 
 *::Acceptance tests::*
 
-1. [passed]Prospect viewing the web page sees the question in format: ID. Question
+1. [passed]Prospect viewing the web page sees the question in the format: ID. Question
 
 2. [passed]Answer format is presented under the question as per wire frame
 
@@ -130,7 +131,7 @@ Response, Recommended Product, Trial
 
                Responses to questions:
                Question x: .....
-               Answer: ....
+               Answer: ...
 
 **3. As an administrator, I need to add a details capture section to the recommendation form. [4]**
 
