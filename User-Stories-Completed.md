@@ -25,6 +25,8 @@ Actual velocity:
 
 Estimated velocity:
 
+![](https://drive.google.com/open?id=0BxTeCThA5omBRlA3OFEybUszN2s)
+
 ##Sprint1
 **1. As an administrator, I need a web page that lets me create as many as questions I want with a yes / no answer.**
 
