@@ -16,19 +16,19 @@ In this week, communications between team members are enhanced, we tended to con
 
 * Jaturaporn -- We should focus on what the team is doing at a time and follow. If we don't do that and when the team moved onto the next step, it quite annoying to go back even if it just a short sprint. 
 
-* JiaWei Zhang-- At start , I didn't pay much attention to split all the user stories. I just did what I think it is critical in this sprint. After finish a part of work , I found that there were lots of tasks which were split by different user stories. Then I picked lots of tasks which I finished and in process. But during my coding , I found some part difficult and I needed Jason to help me work it out. In these process , I found that I really need to pay attention to what my team was doing and picked the task that I was capable of. By the way , split up user stories is important and learn how to code together is also essential.
+* JiaWei Zhang-- At start , I didn't pay much attention to split all the user stories. I just did what I think it is critical in this sprint. After finishing a part of work , I found that there were lots of tasks which were split by different user stories. Then I picked lots of tasks which I finished and in process. But during my coding , I found some part difficult and I needed Jason to help me work it out. In these process , I found that I really need to pay attention to what my team was doing and picked the task that I was capable of. By the way , split up user stories is important and learn how to code together is also essential.
      
 * Jixuan Chen -- We applied correct strategy during this sprint, we first break all user stories down into tasks and then all members were allocated with different set of tasks.
-For communication and synchronization between team members, we need to strenthen our skills in report individual progress to other members and know others' progress.
+For communication and synchronization between team members, we need to strengthen our skills in report individual progress to other members and know others' progress.
 
 **[Sprint3]**
 * YuWenYuan -- Try more self-learning to solve the problem,and we can learn a lot from other team members as well.
 
-* JiaWei Zhang --Study the jsf, spring and hibernate and finish the task of creating product pages. In this process , I found that , learn from others and consult the experienced people is very important.
+* JiaWei Zhang -- Study the JSF, spring and hibernate and finish the task of creating product pages. In this process , I found that , learn from others and consult the experienced people is very important.
 
-* Jaturaporn -- 
+* Jaturaporn -- We need to limit the number of tasks that each member take at a time. Because it will bar other members from contribution when someone takes to many tasks at the beginning and then released them afterward.
 
-* Jixuan Chen -- We need to strenthen our skills in programming with JSF because the amount of work is growing up so we need to accelerate our work. I suggest that we continue to apply pair programming if two members of the team hold similar tasks or work on the same part of the project.Team members need to meet each other more frequently to have standup meetings to have better knowledge about others' work. 
+* Jixuan Chen -- We need to strengthen our skills in programming with JSF because the amount of work is growing up so we need to accelerate our work. I suggest that we continue to apply pair programming if two members of the team hold similar tasks or work on the same part of the project.Team members need to meet each other more frequently to have standup meetings to have better knowledge about others' work. 
 
 **[Sprint2]**
 * YuWenYuan -- Respond questions in the chat group more quickly,then we can collect everyone's opinion immediately.
