@@ -6,6 +6,7 @@ Frequency: Once per week
 * Jixuan Chen -- We had optimized the strategy in this sprint, not only we had a precise task breakdown, but also we managed to define those tasks need to done by cooperation and we were successful in finishing these coupled tasks.
 In this week, communications between team members are enhanced, we tended to contact each other frequently and reported the progress in time, in this way, we had few problems in merging our work.
 
+* Jason Liu -- The scope of this sprint is too big for us. We only had one week left, but we still have one important function not implemented. Ideally, we should stick to the agile principle and only promise we are capable of delivering. However, I suggested that we finish everything that's left on the product backlog even though our product owner was fine with us to leave some of them out and maintain our velocity. In the end, my decision caused the workload for this last week to be a lot more than usual, and each of the team members spent way more time on the project than reasonable. If a similar choice to be made, we should stick to our normal velocity, and not increase the scope of the sprint just because a deadline is coming.
 
 
 **[Sprint4]**
