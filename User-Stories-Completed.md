@@ -1,34 +1,30 @@
 ##Conclusion
-**User story**
+**The software increment being delivered (User stories)**
 
 Sprint | Number of all user stories | Number of completed user stories | Number of incomplete user stories
 ---|---|---|---
-1|1|1|0
+1|3|1|2
 2|5|5|0
 3|6|6|0
 4|6|5|1
-5|6|-|- 
+5|7|-|- 
 
-**Acceptance test**
+**The software increment being delivered (Acceptance tests)**
 
 Sprint | Number of all acceptance tests | Number of passed acceptance tests | Number of failed acceptance tests
 ---|---|---|---
-1|3|3|0
+1|10|3|7
 2|16|16|0
 3|16|16|0
 4|19|18|1
-5|17|-|- 
+5|20|-|- 
 
-**Burn down chart (Waiting for sprint 5 detail)** 
+**Actual velocity vs Estimated velocities** 
 
-Actual velocity:
-
-Estimated velocity:
-
-![](http://i533.photobucket.com/albums/ee336/Kaidou_kaoru/burndown_chart_zpsevuwc7vz.jpg)
+![](http://i533.photobucket.com/albums/ee336/Kaidou_kaoru/velo_zpsrn4nlcny.jpg)
 
 ##Sprint1
-**1. As an administrator, I need a web page that lets me create as many as questions I want with a yes / no answer.**
+**1. [Completed] As an administrator, I need a web page that lets me create as many as questions I want with a yes / no answer.**
 
 *::Acceptance tests::*
 
@@ -44,8 +40,32 @@ Estimated velocity:
 
 3. [passed]Save and display question
 
+**2. [Incompleted] As an administrator, I need to delete a question when it is no longer required.**
+
+*::Acceptance tests::*
+
+1. [failed]DELETE action next to each created question
+
+2. [failed]User confirmation: "Are you sure you want to
+delete this question?" with Cancel / Delete actions and ­
+focus on CANCEL action
+
+3. [failed]Delete: Deletes question and refreshes page
+
+4. [failed]Cancel: Cancels action
+
+**3. [Incompleted] As an administrator, I need to edit a question so I can correct errors.**
+
+*::Acceptance tests::*
+
+1. [failed]EDIT button for created questions that opens question setup page 
+
+2. [failed]User can edit all elements of a question in the same manner as NEW question action
+
+3. [failed]SAVE action that saves and returns to display view
+
 ##Sprint2
-**1. As a prospect, I need to be presented with the question and answer format so I can provide my response.**
+**1. [Completed] As a prospect, I need to be presented with the question and answer format so I can provide my response.**
 
 *::Acceptance tests::*
 
@@ -57,7 +77,7 @@ Estimated velocity:
 
 4. [passed]Prospect is given a message "Thanks!" 
 
-**2. As an administrator, I need to delete a question when it is no longer required.**
+**2. [Completed] As an administrator, I need to delete a question when it is no longer required.**
 
 *::Acceptance tests::*
 
@@ -71,7 +91,7 @@ focus on CANCEL action
 
 4. [passed]Cancel: Cancels action
 
-**3. As an administrator, I need to edit a question so I can correct errors.**
+**3. [Completed] As an administrator, I need to edit a question so I can correct errors.**
 
 *::Acceptance tests::*
 
@@ -81,7 +101,7 @@ focus on CANCEL action
 
 3. [passed]SAVE action that saves and returns to display view
 
-**4. As an administrator, I can create a multiple choice question.**
+**4. [Completed] As an administrator, I can create a multiple choice question.**
 
 *::Acceptance tests::*
 
@@ -89,7 +109,7 @@ focus on CANCEL action
 
 2. [passed]If the administrator chooses not to enter any possible answer then it should be treated as a yes / no question
 
-**5. As an administrator, I need to see a list of all prospects and the answers to all questions so I can provide this information to the sales team.**
+**5. [Completed] As an administrator, I need to see a list of all prospects and the answers to all questions so I can provide this information to the sales team.**
 
 *::Acceptance tests::*
 
@@ -101,7 +121,7 @@ Response, Recommended Product, Trial
 3. [passed]EXPORT action that exports the response in CSV format
 
 ##Sprint3 
-**1. As an administrator, I need to add email address configuration to administrator control panel. [2]**
+**1. [Completed] As an administrator, I need to add email address configuration to administrator control panel. [2]**
 
 *::Acceptance tests::*
 
@@ -109,7 +129,7 @@ Response, Recommended Product, Trial
 
 2. [passed]Cannot be blank
 
-**2. As an administrator, I need to notification to demand generation team. [8]**
+**2. [Completed] As an administrator, I need to notification to demand generation team. [8]**
 
 *::Acceptance tests::*
 
@@ -137,7 +157,7 @@ Response, Recommended Product, Trial
                Question x: .....
                Answer: ...
 
-**3. As an administrator, I need to add a details capture section to the recommendation form. [4]**
+**3. [Completed] As an administrator, I need to add a details capture section to the recommendation form. [4]**
 
 *::Acceptance tests::*
 
@@ -161,7 +181,7 @@ Response, Recommended Product, Trial
 
 8. [passed]After "Submit" is pushed then write responses + prospect info to the database
 
-**4. As an administrator, I need to apply MYOB branding to prospect Q&A pages. [13]**
+**4. [Completed] As an administrator, I need to apply MYOB branding to prospect Q&A pages. [13]**
 
 *::Acceptance tests::*
 
@@ -174,7 +194,7 @@ Response, Recommended Product, Trial
 Primary colour = #5C247B,
 Secondary colour = #00959A
 
-**5. As an administrator, I need to add new or edit products to the product list. [6]**
+**5. [Completed] As an administrator, I need to add new or edit products to the product list. [6]**
 
 *::Acceptance tests::*
 
@@ -187,14 +207,14 @@ Secondary colour = #00959A
         Provisioning Username
         Provisioning Password
 
-**6. As an administrator, I need to view the product list. [5]**
+**6. [Completed] As an administrator, I need to view the product list. [5]**
 
 1. [passed]Product Maintenance button that opens product management page
 
 2. [passed]List of products displayed with appropriate actions
 
 ##Sprint4
-**1. As a prospect, I need to be shown the product overview, the product brochures, product videos and other related links to the product so that I can know more about the product. [13]**
+**1. [Completed] As a prospect, I need to be shown the product overview, the product brochures, product videos and other related links to the product so that I can know more about the product. [13]**
 
 *::Acceptance tests::*
 
@@ -202,7 +222,7 @@ Secondary colour = #00959A
 
 2. [passed]All four sections - HTML overview, pdf document links, embedded videos, and URLs must be displayed
 
-**2. [Incompleted]As a prospect, I need to be recommended a product according to the answers I provided so that I can know which product is the most suitable for me. [8]**
+**2. [Incompleted] As a prospect, I need to be recommended a product according to the answers I provided so that I can know which product is the most suitable for me. [8]**
 
 *::Acceptance tests::*
 
@@ -212,7 +232,7 @@ Secondary colour = #00959A
 
 3. [passed]display different text according to whether a trial is available for the product
 
-**3. As an administrator, I need to see the range of the possible values for each product.**
+**3. [Completed] As an administrator, I need to see the range of the possible values for each product.**
 
 *::Acceptance tests::*
 
@@ -222,7 +242,7 @@ Secondary colour = #00959A
 
 3. [passed]Refresh values every time the page is accessed
 
-**4. As an administrator, I need to be able to add the product weight to each of the question options so that this data can be used in product recommendation. [3]**
+**4. [Completed] As an administrator, I need to be able to add the product weight to each of the question options so that this data can be used in product recommendation. [3]**
 
 *::Acceptance tests::*
 
@@ -236,7 +256,7 @@ Secondary colour = #00959A
 
 5. [passed]Store data after click SAVE button
 
-**5. As an administrator, I need to be able to view the product weight on the maintain question page so that I can have an overview of all the weight configuration. [3]**
+**5. [Completed] As an administrator, I need to be able to view the product weight on the maintain question page so that I can have an overview of all the weight configuration. [3]**
 
 *::Acceptance tests::*
 
@@ -244,7 +264,7 @@ Secondary colour = #00959A
 
 2. [passed]Display product weight for each question options.
 
-**6. As an administrator, I need to be able to write product overview in HTML format for each of our the products so that I can customize the product recommendation page for the product. [5]**
+**6. [Completed] As an administrator, I need to be able to write product overview in HTML format for each of our the products so that I can customize the product recommendation page for the product. [5]**
 
 *::Acceptance tests::*
 
@@ -311,4 +331,15 @@ Secondary colour = #00959A
 *::Acceptance tests::*
 
 1. The displayed data must be from memory so that any recently made changes that are not yet persisted in the database will be reflected in the preview
+
+**7. As a prospect, I need to be recommended a product according to the answers I provided so that I can know which product is the most suitable for me. [8]**
+
+*::Acceptance tests::*
+
+1. Recommended product is chosen according to the accumulated weighting of the products from all the answered questions and the product with the most weight will be recommended
+
+2. [passed]Capture the product recommendation in the database
+
+3. [passed]display different text according to whether a trial is available for the product
+
 
