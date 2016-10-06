@@ -17,7 +17,7 @@ Sprint | Number of all acceptance tests | Number of passed acceptance tests | Nu
 2|16|16|0
 3|16|16|0
 4|19|18|1
-5|20|20|20 
+5|20|20|0 
 
 **Actual velocity vs Estimated velocities** 
 
