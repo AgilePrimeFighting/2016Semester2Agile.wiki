@@ -2,7 +2,7 @@
 
 ![](http://i533.photobucket.com/albums/ee336/Kaidou_kaoru/BD_zpsz49xce9c.jpg)
 
-# Sprint 1
+# Done tasks - Sprint 1
 Tasks | Responsible Person |Status
 ---| --- | --- 
 Set up Tomcat in AWS |Jaturaporn Phromsa-­nga & YuWenYuan |Done
@@ -20,7 +20,7 @@ Create back­end framework / page |TaichenLiu |Done
 Save action  & Database update |TaichenLiu |Done
 
 
-# Sprint 2
+# Done tasks - Sprint 2
 
 Tasks | Responsible Person |Status
 ---| --- | --- 
@@ -33,7 +33,7 @@ Tasks | Responsible Person |Status
    Add option to define choice for question instead of default as a yes/no question|Jaturaporn Phromsa­-nga|Done
    Create page to view the list of  all responses from all prospects with export function|YuWenYuan |Done
 
-# Sprint 3
+# Done tasks - Sprint 3
 Tasks | Responsible Person |Status
 ---| --- | --- 
 Add email address configuration to administrator control panel | TaichenLiu & Mingjun Wu & YuWenYuan |Done
@@ -43,7 +43,7 @@ Add a details capture section to the recommendation form| Jaturaporn Phromsa-­n
 Apply MYOB branding to prospect Q&A pages | Mingjun Wu & YuWenYuan | Done
 As an administrator, I need to view the product list | Jixuan Chen | Done
 
-# Sprint 4
+# Done tasks - Sprint 4
 Tasks | Responsible Person |Status
 ---| --- | --- 
 Modify EditQuestion.xhtml to put table for editing weight |JiaweiZhang & TaichenLiu |Done
@@ -72,7 +72,7 @@ Modify the CollectCustomerDetails.xhtml to display different text according to w
 Add function of editing product overview in the CreateProduct.xhtml| Jixuan Chen | Done 
 sprint 4 Testing and debug | Jiawei Zhang & Jixuan Chen & Mingjun Wu | Done 
 
-# Sprint 5
+# Done tasks - Sprint 5
 Tasks | Responsible Person |Status
 ---| --- | --- 
 create trial company, load data, and create user accounts on MYOB trial site|Taichen Liu |Done
