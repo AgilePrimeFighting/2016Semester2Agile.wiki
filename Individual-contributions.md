@@ -68,20 +68,20 @@ Modify the CollectCustomerDetails.xhtml to display different text according to w
 Add function of editing product overview in the CreateProduct.xhtml| Jixuan Chen | Done 
 sprint 4 Testing and debug | Jiawei Zhang & Jixuan Chen & Mingjun Wu | Done 
 
-# sprint 5 (May need to edit)
+# sprint 5
 Tasks | Responsible Person |Status
 ---| --- | --- 
 create trial company, load data, and create user accounts on MYOB trial site|Taichen Liu |Done
 create service to call soap API in order to create a user on MYOB trial site|Taichen Liu |Done
 Configuring project dependency in order to read and write soap xml|Taichen Liu |Done
 Modify EditProductBean.java to send parameter when preview button is clicked and Modify PreviewRecommendedProductBean.java to receive and set value to display|YuWen Yuan |Done
-Create PreviewRecommendedProduct.xhtml and its bean (These could be almost the same as RecommendedProduct)|YuWenYuan Taichen Liu|Done
+Create PreviewRecommendedProduct.xhtml and its bean (These could be almost the same as RecommendedProduct)|YuWenYuan &  Taichen Liu|Done
 Handle when product recommendation doesn't exist or provided correct recommendation|MingJun Wu|Done
 Add PREVIEW button in EditProduct.xhtml|YuWenYuan |Done
 Modify EditProductBean.java to provide support for add and remove of video links|YuWen Yuan |Done
 Create viewPDFBean.java to review all the pdf files under one product|Jiawei Zhang |Done
-Wrong title of add Question page| Jaturaporn Phromsa­-nga |Done 
-Product Overview| Jaturaporn Phromsa­-nga |Done
+Edit wrong title of add Question page| Jaturaporn Phromsa­-nga |Done 
+Add function for putting product overview in create edit page| Jaturaporn Phromsa­-nga |Done
 Create Pdf table in DB. Having 4 columns which are PDF_ID, PRODUCT_ID, PDF_NAME, and PDF_FILE|Jiawei Zhang |Done
 Create Pdf.java class referred to the Pdf table in DB|Jiawei Zhang |Done
 Create Video table, having 6 columns, VIDEO_ID, PRODUCT_ID, VIDEO_NAME, Video_URL, VIDEO_DESCRIPTION, and VIDEO_LENGTH| Jaturaporn Phromsa-­nga |Done 
@@ -90,7 +90,7 @@ Create Url.java corresponding to Url table|Jixuan Chen | Done
 Create Video.java corresponding to Video table| Jaturaporn Phromsa­-nga |Done 
 Modify EditProductBean.java to provide support for add and remove of pdf files|Jiawei Zhang |Done
 Modify RecommendedProduct.xhtml to put register button to go to collect customer detail page at both top and bottom of the page and having different text whether trial is available for the product| Jaturaporn Phromsa­-nga |Done 
-Display of recommendation page to ensure each product can be displayed of the page after the prospects answer all the questions.|MingJun Wu |Done
+Display of recommendation page to ensure every product can be displayed the page after the prospects answer all the questions|MingJun Wu |Done
 Create CollectCustomerDetailBean.java and move function for collecting customer detail from AnswerQuestionBean.java to CollectCustomerDetailBean.java, then Modify CollectCustomerDetail.xhtml regarding the above change. This bean should contain one Customer object, which is similar to how the answer questions bean is done currently | Jaturaporn Phromsa-­nga |Done 
 Modify CollectCustomerDetail.xhtml head text to show different text whether trial is available for the product and if the trial is available, add checkbox to lets prospects choose whether they want to try a trial | Jaturaporn Phromsa-­nga |Done 
 Modify AnswerQuestionBean.java to link to recommendation product page instead of collect customer detail after recommended product have been chosen| Jaturaporn Phromsa-­nga |Done 
@@ -101,7 +101,12 @@ Modify CreateProductBean.java to provide support for add and remove of pdf files
 Modify CreateProductBean.java to provide support for add and remove of video links|YuWen Yuan |Done
 Modify EditProduct.xhtml to display configuration tools for pdf, video link and URL |JiaweiZhang & Jixuan Chen |Done
 Modify CreateProductBean.java to provide support for add and remove of URL |YuWen Yuan |Done
-Modify RecommendedProduct.xhtml and RecomendedProductBean.java to display full content of product recommendation page| Jixuan Chen & Mingjun Wu Taichen Liu|Done
-Configure relationship OneToMany for URL, pdf, and videoLink in Product.java |Jiawei Zhang & Jixuan Chen Taichen Liu|Done
+Modify RecommendedProduct.xhtml and RecomendedProductBean.java to display full content of product recommendation page| Jixuan Chen & Mingjun Wu & Taichen Liu|Done
+Configure relationship OneToMany for URL, pdf, and videoLink in Product.java |Jiawei Zhang & Jixuan Chen & Taichen Liu|Done
 Modify the products data to display the real product information|MingJun Wu |Done
 Modify the questions data to display the true questions about the MYOB product|MingJun Wu |Done
+Expand collection customer information label|Jiawei Zhang|Done
+Highlight the product name in recommended page|Jixuan Chen|Done
+Fix recommended product issue|MingJun Wu|Done
+Asking about javascript injection|Taichen Liu|Done
+Asking about recommendation flow|Taichen Liu|Done
