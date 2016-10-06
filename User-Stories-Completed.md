@@ -7,7 +7,7 @@ Sprint | Number of all user stories | Number of completed user stories | Number 
 2|5|5|0
 3|6|6|0
 4|6|5|1
-5|7|-|- 
+5|7|7|0 
 
 **The software increment being delivered (Acceptance tests)**
 
@@ -17,7 +17,7 @@ Sprint | Number of all acceptance tests | Number of passed acceptance tests | Nu
 2|16|16|0
 3|16|16|0
 4|19|18|1
-5|20|-|- 
+5|20|20|20 
 
 **Actual velocity vs Estimated velocities** 
 
@@ -277,66 +277,66 @@ Secondary colour = #00959A
 4. [passed]SAVE button to save the text entered
 
 ##Sprint5 (Have not been demo to customer to indicate if they pass acceptance tests yet)
-**1. As a prospect, first get the recommended page before answer the personal details. [3]**
+**1. [Completed] As a prospect, first get the recommended page before answer the personal details. [3]**
 
 *::Acceptance tests::*
 
-1. Go to the recommended page before answer the personal details page 
+1. [passed]Go to the recommended page before answer the personal details page 
 
-**2. As a prospect, I need to be able to start a free trial of the recommended product by receiving an email. [28]**
-
-*::Acceptance tests::*
-
-1. Create manually demo company.
-
-2. On the contact page , if the free trail is available  for the product , there should be a checkbox for the prospect to indicate whether they want to start a free trial or not. 
-
-3. If the prospect chose to start a free trial , they will receive an email with logging information (URL , the trial ) 
-
-4. User can log in the trail system with username and password
-
-**3. As an administrator, I need to be able to save and edit URLs so that they can be shown as additional links to the prospects. [5]**
+**2. [Completed] As a prospect, I need to be able to start a free trial of the recommended product by receiving an email. [28]**
 
 *::Acceptance tests::*
 
-1. Display existing links to the administrator
+1. [passed]Create manually demo company.
 
-2. ADD button will open a pop-up so the URL, text to be displayed as the link can be captured
+2. [passed]On the contact page , if the free trail is available  for the product , there should be a checkbox for the prospect to indicate whether they want to start a free trial or not. 
 
-3. EDIT and DELETE button to change the saved URLs
+3. [passed]If the prospect chose to start a free trial , they will receive an email with logging information (URL , the trial ) 
 
-**4. As an administrator, I need to be able to save and edit links to pdf documents so that they can be shown as product brochures to the prospects. [8]**
+4. [passed]User can log in the trail system with username and password
 
-*::Acceptance tests::*
-
-1. Display existing pdf links to the administrator
-
-2. ADD button will open a pop-up so document name, document URL can be captured, also provide upload of document thumbnail
-
-3. Indicate maximum thumbnail size to administrator
-
-4. EDIT and DELETE button to change the saved documents
-
-**5. As an administrator, I need to be able to save and edit links to videos so that they can be shown as product videos to the prospects. [8]**
+**3. [Completed] As an administrator, I need to be able to save and edit URLs so that they can be shown as additional links to the prospects. [5]**
 
 *::Acceptance tests::*
 
-1. Display existing video links to the administrator
-2. ADD button will open a pop-up so video name, video URL, video description and video length can be captured
-3. Allow upload of thumbnail with the size 200 * 60
-4. EDIT and DELETE button to change the saved video links
+1. [passed]Display existing links to the administrator
 
-**6. As an administrator, I need to be able to preview the product recommendation page so that I can see the effect of my editions. [13]**
+2. [passed]ADD button will open a pop-up so the URL, text to be displayed as the link can be captured
 
-*::Acceptance tests::*
+3. [passed]EDIT and DELETE button to change the saved URLs
 
-1. The displayed data must be from memory so that any recently made changes that are not yet persisted in the database will be reflected in the preview
-
-**7. As a prospect, I need to be recommended a product according to the answers I provided so that I can know which product is the most suitable for me. [8]**
+**4. [Completed] As an administrator, I need to be able to save and edit links to pdf documents so that they can be shown as product brochures to the prospects. [8]**
 
 *::Acceptance tests::*
 
-1. Recommended product is chosen according to the accumulated weighting of the products from all the answered questions and the product with the most weight will be recommended
+1. [passed]Display existing pdf links to the administrator
+
+2. [passed]ADD button will open a pop-up so document name, document URL can be captured, also provide upload of document thumbnail
+
+3. [passed]Indicate maximum thumbnail size to administrator
+
+4. [passed]EDIT and DELETE button to change the saved documents
+
+**5. [Completed] As an administrator, I need to be able to save and edit links to videos so that they can be shown as product videos to the prospects. [8]**
+
+*::Acceptance tests::*
+
+1. [passed]Display existing video links to the administrator
+2. [passed]ADD button will open a pop-up so video name, video URL, video description and video length can be captured
+3. [passed]Allow upload of thumbnail with the size 200 * 60
+4. [passed]EDIT and DELETE button to change the saved video links
+
+**6. [Completed] As an administrator, I need to be able to preview the product recommendation page so that I can see the effect of my editions. [13]**
+
+*::Acceptance tests::*
+
+1. [passed]The displayed data must be from memory so that any recently made changes that are not yet persisted in the database will be reflected in the preview
+
+**7. [Completed] As a prospect, I need to be recommended a product according to the answers I provided so that I can know which product is the most suitable for me. [8]**
+
+*::Acceptance tests::*
+
+1. [passed]Recommended product is chosen according to the accumulated weighting of the products from all the answered questions and the product with the most weight will be recommended
 
 2. [passed]Capture the product recommendation in the database
 
