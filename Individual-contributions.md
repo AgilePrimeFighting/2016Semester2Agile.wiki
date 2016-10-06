@@ -101,3 +101,6 @@ Modify EditProduct.xhtml to display configuration tools for pdf, video link and 
 Modify CreateProductBean.java to provide support for add and remove of URL |YuWen Yuan |Done
 Modify RecommendedProduct.xhtml and RecomendedProductBean.java to display full content of product recommendation page| Jixuan Chen & Mingjun Wu Taichen Liu|Done
 Configure relationship OneToMany for URL, pdf, and videoLink in Product.java |Jiawei Zhang & Jixuan Chen Taichen Liu|Done
+Modify the products data to display the real product information|MingJun Wu |Done
+Modify the questions data to display the true questions about the MYOB product|MingJun Wu |Done
+Display of recommendation page to ensure each product can be displayed in the page after the prospects answer all the questions.|MingJun Wu |Done
