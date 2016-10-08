@@ -8,6 +8,7 @@ In this week, communications between team members are enhanced, we tended to con
 
 * Jason Liu -- The scope of this sprint is too big for us. We only had one week left, but we still have one important function not implemented. Ideally, we should stick to the agile principle and only promise we are capable of delivering. However, I suggested that we finish everything that's left on the product backlog even though our product owner was fine with us to leave some of them out and maintain our velocity. In the end, my decision caused the workload for this last week to be a lot more than usual, and each of the team members spent way more time on the project than reasonable. If a similar choice to be made, we should stick to our normal velocity, and not increase the scope of the sprint just because a deadline is coming.
 
+* Jaturaporn -- This sprint we take almost double work from usual. This is because it is the last sprint and one of the main features have not been started yet. As a result, we decided to include that user story to this sprint. In my point of view, we should not do like this again, even if at last we can achieve the goal.   
 
 **[Sprint4]**
 
@@ -19,7 +20,7 @@ In this week, communications between team members are enhanced, we tended to con
 
 * JiaWei Zhang-- At start , I didn't pay much attention to split all the user stories. I just did what I think it is critical in this sprint. After finishing a part of work , I found that there were lots of tasks which were split by different user stories. Then I picked lots of tasks which I finished and in process. But during my coding , I found some part difficult and I needed Jason to help me work it out. In these process , I found that I really need to pay attention to what my team was doing and picked the task that I was capable of. By the way , split up user stories is important and learn how to code together is also essential.
      
-* Jixuan Chen -- We applied correct strategy during this sprint, we first break all user stories down into tasks and then all members were allocated with different set of tasks.
+* Jixuan Chen -- We applied correct strategy during this sprint, we first break all user stories down into tasks and then all members were allocated with a different set of tasks.
 For communication and synchronization between team members, we need to strengthen our skills in report individual progress to other members and know others' progress.
 
 **[Sprint3]**
@@ -48,4 +49,4 @@ For communication and synchronization between team members, we need to strengthe
 
 * JiaWei Zhang -- Work with 6 people together to focus on one question sometimes is not high-efficient. Because there are lots of communication and negotiation with others better in a small group.
 
-* Jixuan Chen -- We estimated how our ability can match this sprint's task, and we negotiated with our customer to have a suitable work amount in the first sprint, that is a successful adjustment. We must continue to learn and be familiar with relevate technologies.
+* Jixuan Chen -- We estimated how our ability can match this sprint's task, and we negotiated with our customer to have a suitable work amount in the first sprint, that is a successful adjustment. We must continue to learn and be familiar with relevant technologies.
